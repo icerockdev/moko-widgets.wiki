@@ -1,6 +1,5 @@
-# Widgets gallery
-## InputWidget
-### SystemInputViewFactory
+# InputWidget
+## SystemInputViewFactory
 code:
 ```kotlin
 val theme = Theme {
@@ -18,7 +17,7 @@ preview:
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 
-### FloatingLabelInputViewFactory
+## FloatingLabelInputViewFactory
 code:
 ```kotlin
 val theme = Theme {
