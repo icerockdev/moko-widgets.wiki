@@ -1,4 +1,3 @@
-- [Widgets gallery](#widgets-gallery)
-  * [InputWidget](#inputwidget)
-    + [SystemInputViewFactory](#systeminputviewfactory)
-    + [FloatingLabelInputViewFactory](#floatinglabelinputviewfactory)
+- [InputWidget](#inputwidget)
+  * [SystemInputViewFactory](#systeminputviewfactory)
+  * [FloatingLabelInputViewFactory](#floatinglabelinputviewfactory)
