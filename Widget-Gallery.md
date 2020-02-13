@@ -39,8 +39,8 @@ preview:
 
 | Android  | iOS |
 | ------------- | ------------- |
-| ![image](https://user-images.githubusercontent.com/5010169/74401459-e20d5c80-4e53-11ea-9d97-6f13d80abd88.png) | ![Simulator Screen Shot - iPhone 11 - 2020-02-13 at 11 32 48](https://user-images.githubusercontent.com/5010169/74401698-aa52e480-4e54-11ea-8b47-618056957514.png)  |
-| ![Screenshot_1581568231](https://user-images.githubusercontent.com/5010169/74401592-5516d300-4e54-11ea-9383-52a436fbf584.png) | ![Simulator Screen Shot - iPhone 11 - 2020-02-13 at 11 32 58](https://user-images.githubusercontent.com/5010169/74401739-c6568600-4e54-11ea-9557-e9272ab6c699.png)  |
+| [[https://user-images.githubusercontent.com/5010169/74401459-e20d5c80-4e53-11ea-9d97-6f13d80abd88.png\|width=500px]] | [[https://user-images.githubusercontent.com/5010169/74401698-aa52e480-4e54-11ea-8b47-618056957514.png\|width=500px]]  |
+| [[https://user-images.githubusercontent.com/5010169/74401592-5516d300-4e54-11ea-9383-52a436fbf584.png\|width=500px]] | [[https://user-images.githubusercontent.com/5010169/74401739-c6568600-4e54-11ea-9557-e9272ab6c699.png\|width=500px]] |
 
 ## FloatingLabelInputViewFactory
 code:
@@ -91,8 +91,8 @@ preview:
 
 | Android  | iOS |
 | ------------- | ------------- |
-| ![Screenshot_1581567975](https://user-images.githubusercontent.com/5010169/74401493-fa7d7700-4e53-11ea-9343-0835e8306c3f.png) | ![Simulator Screen Shot - iPhone 11 - 2020-02-13 at 11 32 48](https://user-images.githubusercontent.com/5010169/74401707-b2ab1f80-4e54-11ea-8cb6-f277eabc31bb.png)  |
-| ![Screenshot_1581568231](https://user-images.githubusercontent.com/5010169/74401595-5cd67780-4e54-11ea-86b5-7cecf3ff9af7.png) | ![Simulator Screen Shot - iPhone 11 - 2020-02-13 at 11 32 58](https://user-images.githubusercontent.com/5010169/74401752-cce4fd80-4e54-11ea-9566-0224df01ed9c.png)  |
+| [[https://user-images.githubusercontent.com/5010169/74401493-fa7d7700-4e53-11ea-9343-0835e8306c3f.png\|width=500px]] | [[https://user-images.githubusercontent.com/5010169/74401707-b2ab1f80-4e54-11ea-8cb6-f277eabc31bb.png\|width=500px]] |
+| [[https://user-images.githubusercontent.com/5010169/74401595-5cd67780-4e54-11ea-86b5-7cecf3ff9af7.png\|width=500px]] | [[https://user-images.githubusercontent.com/5010169/74401752-cce4fd80-4e54-11ea-9566-0224df01ed9c.png\|width=500px]] |
 
 ## FlatInputViewFactory
 code:
@@ -125,5 +125,5 @@ preview:
 
 | Android  | iOS |
 | ------------- | ------------- |
-| ![Screenshot_1581567975](https://user-images.githubusercontent.com/5010169/74401534-213bad80-4e54-11ea-85b8-5035efcb33b4.png) | ![Simulator Screen Shot - iPhone 11 - 2020-02-13 at 11 32 48](https://user-images.githubusercontent.com/5010169/74401723-ba6ac400-4e54-11ea-97ff-8e84ee985158.png)  |
-| ![Screenshot_1581568231](https://user-images.githubusercontent.com/5010169/74401603-665fdf80-4e54-11ea-912e-1f1433c2816e.png) | ![Simulator Screen Shot - iPhone 11 - 2020-02-13 at 11 32 58](https://user-images.githubusercontent.com/5010169/74401765-d53d3880-4e54-11ea-8087-16dfc94fdcf8.png)  |
+| [[https://user-images.githubusercontent.com/5010169/74401534-213bad80-4e54-11ea-85b8-5035efcb33b4.png\|width=500px]] | [[https://user-images.githubusercontent.com/5010169/74401723-ba6ac400-4e54-11ea-97ff-8e84ee985158.png\|width=500px]] |
+| [[https://user-images.githubusercontent.com/5010169/74401603-665fdf80-4e54-11ea-912e-1f1433c2816e.png\|width=500px]] | [[https://user-images.githubusercontent.com/5010169/74401765-d53d3880-4e54-11ea-8087-16dfc94fdcf8.png\|width=500px]] |
